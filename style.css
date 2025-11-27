@@ -38,6 +38,7 @@ body {
   flex-direction: column;
   text-align: center;
 }
+
 .countdown div .value {
   font-size: 2.5em;
   font-weight: 400;
