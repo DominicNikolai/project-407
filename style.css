@@ -41,7 +41,6 @@ body {
 .countdown div .value {
   font-size: 2.5em;
   font-weight: 400;
-  /* text-shadow: 0 0 0.05em red, 0 0 0.1em black; */
 }
 .countdown div .label {
   font-size: 0.8em;
