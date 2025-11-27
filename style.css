@@ -33,6 +33,7 @@ body {
     drop-shadow(0.05em 0.05em 0.05em rgba(0, 0, 0, 1))
     drop-shadow(0 0 0.5em rgba(255, 192, 203, 0.5));
 }
+
 .countdown div {
   display: flex;
   flex-direction: column;
